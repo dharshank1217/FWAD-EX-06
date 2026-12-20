@@ -30,7 +30,7 @@ Step 6:
 Publish the website in Localhost.
 
 PROGRAM :
-
+```
 index.html
 
 <!DOCTYPE html>
@@ -344,7 +344,7 @@ document.addEventListener("keydown", function(event) {
         clearDisplay();
     }
 });
-
+```
 OUTPUT:
 <img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/76fefb48-9750-44bc-81dc-3df2c7218b99" />
 
